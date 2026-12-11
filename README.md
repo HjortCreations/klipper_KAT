@@ -569,7 +569,7 @@ KAT_TEST_RESONANCES_Y
 KAT_TEST_RESONANCES_Z
 ```
 
-`KAT_GENERATE_SHAPER_GRAPHS` is the normal one-click workflow. In Mainsail, its `AXIS` parameter gives the macro a small options arrow; leaving the value empty runs both X and Y. Before a test KAT homes when required, then runs `QUAD_GANTRY_LEVEL` or `Z_TILT_ADJUST` when configured. It re-homes Z afterward because leveling changes the physical reference plane. Set `variable_resonance_use_gantry_level: 0` in `KAT/variables.cfg` only when you deliberately want to skip that preparation.
+`KAT_GENERATE_SHAPER_GRAPHS` is the normal one-click workflow. In Mainsail, its `AXIS` parameter gives the macro a small options arrow; leaving the value empty runs both X and Y. Before a test KAT homes when required, then checks whether the configured `QUAD_GANTRY_LEVEL` or `Z_TILT_ADJUST` has already been applied. If leveling is needed, KAT runs it and re-homes Z because leveling changes the physical reference plane. Set `variable_resonance_use_gantry_level: 0` in `KAT/variables.cfg` only when you deliberately want to skip that preparation.
 
 Expected output location:
 
